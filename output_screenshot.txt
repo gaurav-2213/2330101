@@ -1,0 +1,115 @@
+
+╔======================================================================================================================╗
+║                                                                                                                      ║
+║                                     CAMPUS NOTIFICATIONS - PRIORITY INBOX SYSTEM                                     ║
+║                                                                                                                      ║
+╚======================================================================================================================╝
+
+[*] Adding 12 notifications to the system...
+
+========================================================================================================================
+ INITIAL PRIORITY INBOX - TOP 10 NOTIFICATIONS
+========================================================================================================================
+Rank   ID    Category     Status     Priority   Title                          Time Ago    
+------------------------------------------------------------------------------------------------------------------------
+1      9     placement    📕 Unread   99.97      Microsoft Final Round          10m ago     
+2      1     placement    📕 Unread   99.82      Amazon Internship Offer        1h ago      
+3      2     placement    📕 Unread   99.64      Google Interview Round 2       2h ago      
+4      3     result       📕 Unread   82.41      Advanced Algorithms - Midterm Results 30m ago     
+5      4     result       📕 Unread   81.96      Data Science Project - Grade Posted 3h ago      
+6      5     result       📕 Unread   78.21      Operating Systems Assignment   1d ago      
+7      10    event        📕 Unread   64.87      Scholarship Application Status 45m ago     
+8      6     event        📕 Unread   64.73      Tech Talk: AI and Machine Learning 1h ago      
+9      11    result       📕 Unread   61.07      Database Design Exam           5d ago      
+10     12    event        📕 Unread   60.71      Summer Internship Fair         1d ago      
+========================================================================================================================
+Unread notifications: 10
+========================================================================================================================
+
+📌 TOP PRIORITY NOTIFICATION DETAILS:
+
+────────────────────────────────────────────────────────────────────────────────
+Notification ID: 9
+Title: Microsoft Final Round
+Message: Congratulations! You qualified for the final round.
+Category: PLACEMENT
+Sender: Placement Cell
+Status: Unread
+Priority Score: 99.97
+Time: 10m ago
+────────────────────────────────────────────────────────────────────────────────
+
+[*] Simulating user interactions...
+    ✓ Marked notifications 9 and 1 as read
+
+========================================================================================================================
+ UPDATED PRIORITY INBOX (After Reading) - TOP 10 NOTIFICATIONS
+========================================================================================================================
+Rank   ID    Category     Status     Priority   Title                          Time Ago    
+------------------------------------------------------------------------------------------------------------------------
+1      9     placement    📖 Read     99.97      Microsoft Final Round          10m ago     
+2      1     placement    📖 Read     99.82      Amazon Internship Offer        1h ago      
+3      2     placement    📕 Unread   99.64      Google Interview Round 2       2h ago      
+4      3     result       📕 Unread   82.41      Advanced Algorithms - Midterm Results 30m ago     
+5      4     result       📕 Unread   81.96      Data Science Project - Grade Posted 3h ago      
+6      5     result       📕 Unread   78.21      Operating Systems Assignment   1d ago      
+7      10    event        📕 Unread   64.87      Scholarship Application Status 45m ago     
+8      6     event        📕 Unread   64.73      Tech Talk: AI and Machine Learning 1h ago      
+9      11    result       📕 Unread   61.07      Database Design Exam           5d ago      
+10     12    event        📕 Unread   60.71      Summer Internship Fair         1d ago      
+========================================================================================================================
+Unread notifications: 8
+========================================================================================================================
+
+[*] New notification arriving...
+    ✓ New placement notification added
+
+========================================================================================================================
+ UPDATED PRIORITY INBOX (After New Notification) - TOP 10 NOTIFICATIONS
+========================================================================================================================
+Rank   ID    Category     Status     Priority   Title                          Time Ago    
+------------------------------------------------------------------------------------------------------------------------
+1      13    placement    📕 Unread   100.00     JPMorgan Chase - Urgent: Final Round Update 0s ago      
+2      9     placement    📖 Read     99.97      Microsoft Final Round          10m ago     
+3      1     placement    📖 Read     99.82      Amazon Internship Offer        1h ago      
+4      2     placement    📕 Unread   99.64      Google Interview Round 2       2h ago      
+5      3     result       📕 Unread   82.41      Advanced Algorithms - Midterm Results 30m ago     
+6      4     result       📕 Unread   81.96      Data Science Project - Grade Posted 3h ago      
+7      5     result       📕 Unread   78.21      Operating Systems Assignment   1d ago      
+8      10    event        📕 Unread   64.87      Scholarship Application Status 45m ago     
+9      6     event        📕 Unread   64.73      Tech Talk: AI and Machine Learning 1h ago      
+10     11    result       📕 Unread   61.07      Database Design Exam           5d ago      
+========================================================================================================================
+Unread notifications: 8
+========================================================================================================================
+
+
+========================================================================================================================
+PRIORITY CALCULATION BREAKDOWN
+========================================================================================================================
+
+Formula: Priority Score = (Weight Score × 0.7) + (Recency Score × 0.3)
+
+Weight Hierarchy:
+  • Placement: 100 points (Highest priority)
+  • Result:     75 points (Medium priority)
+  • Event:      50 points (Lowest priority)
+
+Recency Calculation:
+  • Max age considered: 168 hours
+  • Older notifications fade: linear decay from 100 to 0
+  • Very recent notifications get boost in recency score
+
+Time Complexity Analysis:
+  • Add Notification:        O(log N) - heap insertion
+  • Get Top Notifications:   O(N log N) - sorting (N=10)
+  • Mark as Read:            O(1) - dictionary lookup
+  • Remove Notification:     O(1) - dictionary deletion
+========================================================================================================================
+
+STATISTICS:
+  • Top 10 maintained: 10 notifications
+  • Unread in top 10: 8
+  • Total tracked: 13 notifications
+
+
